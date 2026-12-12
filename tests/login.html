@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #f3f5f9;
+      color: #182230;
+      font-family: Arial, sans-serif;
+    }
+
+    .login-card {
+      width: min(100%, 400px);
+      padding: 36px;
+      border: 1px solid #e4e8ef;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 16px 40px rgb(24 34 48 / 8%);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      margin: 0 0 28px;
+      color: #667085;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cfd6e1;
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    input:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #b7d3ff;
+      outline-offset: 2px;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 4px 0 22px;
+      color: #475467;
+      font-size: 14px;
+    }
+
+    .actions {
+      display: grid;
+      gap: 12px;
+    }
+
+    button {
+      min-height: 44px;
+      border: 0;
+      border-radius: 8px;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sign-in {
+      background: #315ee7;
+      color: #fff;
+    }
+
+    .sign-up {
+      border: 1px solid #cfd6e1;
+      background: #fff;
+      color: #182230;
+    }
+  </style>
+</head>
+<body>
+  <main class="login-card">
+    <h1>Welcome back</h1>
+    <p class="subtitle">Sign in to your account to continue.</p>
+
+    <form action="#" method="post">
+      <label class="field" for="username">
+        Username
+        <input
+          id="username"
+          name="username"
+          type="text"
+          autocomplete="username"
+          placeholder="Enter your username"
+          required
+        >
+      </label>
+
+      <label class="field" for="password">
+        Password
+        <input
+          id="password"
+          name="password"
+          type="password"
+          autocomplete="current-password"
+          placeholder="Enter your password"
+          required
+        >
+      </label>
+
+      <label class="remember">
+        <input id="remember-me" name="remember-me" type="checkbox">
+        Remember Me
+      </label>
+
+      <div class="actions">
+        <button class="sign-in" type="submit">Sign In</button>
+        <button class="sign-up" type="button">Sign Up</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
